@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bantuan Akademik Profesional</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">JOKI IN AJA</div>
+            <div class="nav-links">
+                <a href="#services">Layanan</a>
+                <a href="#about">Tentang</a>
+                <a href="#contact">Kontak</a>
+            </div>
+            <div class="cart-icon" id="cartIcon">
+                <span class="material-icons">shopping_cart</span>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-headline">Pusing Banyak Tugas??, Joki in Aja Solusinya!!!</h1>
+            <p class="hero-subheadline">Joki Makalah - Jurnal. Murah,Meriah,Muntah!!</p>
+            <a href="#services" class="cta-button">Mulai Pilih Layanan</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <h2 class="section-title">Layanan Kami</h2>
+        <div class="service-cards">
+            <!-- Proofreading Card -->
+            <div class="service-card" data-service-id="proofreading">
+                <div class="card-header">
+                    <h3>Makalah Tanpa Data</h3>
+                    <div class="price">Rp 5.000 <span class="unit">per halaman</span></div>
+                </div>
+                <p class="card-desc">Hanya Memberikan Judul dan tambahan lain nya.</p>
+                <div class="card-actions">
+                    <div class="quantity-control">
+                        <button class="quantity-btn minus">-</button>
+                        <input type="number" class="quantity-input" value="1" min="1">
+                        <button class="quantity-btn plus">+</button>
+                    </div>
+                    <button class="add-to-cart">Tambah ke Keranjang</button>
+                </div>
+            </div>
+
+            <!-- Data Assistance Card -->
+            <div class="service-card" data-service-id="data_assist">
+                <div class="card-header">
+                    <h3>Makalah Dengan Data</h3>
+                    <div class="price">Rp 2.500 <span class="unit">per halaman</span></div>
+                </div>
+                <p class="card-desc">Memiliki data sendiri dan tinggal Menyusun nya.</p>
+                <div class="card-actions">
+                    <div class="quantity-control">
+                        <button class="quantity-btn minus">-</button>
+                        <input type="number" class="quantity-input" value="1" min="1">
+                        <button class="quantity-btn plus">+</button>
+                    </div>
+                    <button class="add-to-cart">Tambah ke Keranjang</button>
+                </div>
+            </div>
+
+            <!-- Journal Review Card -->
+            <div class="service-card" data-service-id="journal_review">
+                <div class="card-header">
+                    <h3>Jurnal</h3>
+                    <div class="price">Rp 10.000 <span class="unit">per lembar</span></div>
+                </div>
+                <p class="card-desc">Judul dan Aturan Penulisan.</p>
+                <div class="card-actions">
+                    <div class="quantity-control">
+                        <button class="quantity-btn minus">-</button>
+                        <input type="number" class="quantity-input" value="1" min="1">
+                        <button class="quantity-btn plus">+</button>
+                    </div>
+                    <button class="add-to-cart">Tambah ke Keranjang</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Section -->
+    <section class="info">
+        <div class="info-container">
+            <div class="info-box">
+                <h3>Waktu Pengerjaan</h3>
+                <p>Maksimal 1 Hari, Tergantung antrian.</p>
+            </div>
+            <div class="info-box">
+                <h3>Keterangan</h3>
+                <p>Harga berdasarkan jumlah halaman. Semua layanan bersifat legal dan hanya untuk pendampingan akademik.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">Tentang Kami</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Profesional dan Terpercaya</h3>
+                    <p>Layanan ini ada untuk membantu para mahasiswa dalam mengerjakan tugas bagi mereka yang membutuhkan bantuan akademik.</p>
+                    <p>Layanan kami dirancang untuk memberikan solusi cepat, berkualitas, dan terjangkau bagi semua kebutuhan akademik Anda. Kami memahami betapa pentingnya deadline dan kualitas dalam dunia akademik, sehingga kami berkomitmen untuk memberikan hasil terbaik dalam waktu yang singkat.</p>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <span class="material-icons">school</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-features">
+                <div class="feature">
+                    <div class="feature-icon">
+                        <span class="material-icons">verified</span>
+                    </div>
+                    <h4>Berkualitas Tinggi</h4>
+                    <p>Setiap pekerjaan melalui proses quality control ketat untuk memastikan hasil terbaik.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <span class="material-icons">schedule</span>
+                    </div>
+                    <h4>Tepat Waktu</h4>
+                    <p>Kami menghargai waktu Anda dan selalu menyelesaikan pekerjaan sesuai deadline yang ditetapkan.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <span class="material-icons">security</span>
+                    </div>
+                    <h4>Terjamin Keamanannya</h4>
+                    <p>Data dan dokumen Anda kami jaga kerahasiaannya dengan sistem keamanan terbaik.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Hubungi Kami</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Informasi Kontak</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <span class="material-icons">location_on</span>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Alamat</h4>
+                            <p>Desa Celawan Dusun 4, Kec. Pantai Cermin, Kab. Serdang Bedagai</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <span class="material-icons">phone</span>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Telepon</h4>
+                            <p>+62 895-3332-92713</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <span class="material-icons">email</span>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Email</h4>
+                            <p>orryporew10@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <span class="material-icons">schedule</span>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Jam Operasional</h4>
+                            <p>Senin - Jumat: 09.00 - 21.00<br>Sabtu - Minggu: 10.00 - 18.00<br>Jam operasional bisa saja berubah </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Kirim Pesan</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="contactName">Nama Lengkap</label>
+                            <input type="text" id="contactName" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Email</label>
+                            <input type="email" id="contactEmail" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject">Subjek</label>
+                            <input type="text" id="contactSubject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Pesan</label>
+                            <textarea id="contactMessage" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Popup -->
+    <div class="cart-popup" id="cartPopup">
+        <div class="cart-header">
+            <h3>Keranjang Belanja</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be dynamically added here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">Rp 0</span>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">Pesan via WhatsApp</button>
+        </div>
+    </div>
+
+    <!-- Checkout Section -->
+    <section class="checkout-section" id="checkoutSection">
+        <div class="checkout-container">
+            <h2>Informasi Pemesanan</h2>
+            <form id="checkoutForm">
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap *</label>
+                    <input type="text" id="nama" name="nama" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                <div class="form-group">
+                    <label for="wa">Nomor WhatsApp *</label>
+                    <input type="tel" id="wa" name="wa" placeholder="0812xxxxxxx" required>
+                </div>
+                <button type="submit" class="submit-btn">Pesan via WhatsApp</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Joki in aja</h3>
+                    <p>Menyediakan layanan bantuan akademik profesional untuk mahasiswa.</p>
+                    <div class="social-links">
+                        <!--  <a href="#"><span class="material-icons">facebook</span></a>
+                        <a href="#"><span class="material-icons">alternate_email</span></a>
+                        <a href="#"><span class="material-icons">chat</span></a>
+                        <a href="#"><span class="material-icons">photo_camera</span></a> -->
+                       
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Link Cepat</h3>
+                    <ul>
+                        <li><a href="#services">Layanan</a></li>
+                        <li><a href="#about">Tentang Kami</a></li>
+                        <li><a href="#contact">Kontak</a></li>
+                        <li><a href="#checkoutSection">Pemesanan</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Layanan</h3>
+                    <ul>
+                        <li><a href="#services">Makalah</a></li>
+                        <li><a href="#services">Jurnal</a></li>
+                       
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 JOKI IN AJA. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
